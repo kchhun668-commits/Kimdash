@@ -1,0 +1,25 @@
+.Layout-Header{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    background: #001529;
+    padding: 10px 10px;
+    color: beige;
+    height: 100px;
+}
+.pic-header{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+.Layout-pic{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+.role-header{
+    display: flex;
+    justify-content: space-between;
+}
